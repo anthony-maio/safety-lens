@@ -1,5 +1,3 @@
-import pytest
-import torch
 from safety_lens.eval import WhiteBoxWrapper, white_box_metric
 
 

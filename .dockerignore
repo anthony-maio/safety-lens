@@ -1,0 +1,10 @@
+*
+!requirements.txt
+!pyproject.toml
+!README.md
+!LICENSE
+!app.py
+!safety_lens/
+!safety_lens/**
+**/__pycache__/
+**/*.py[cod]

@@ -1,5 +1,6 @@
 import pytest
 import torch
+
 from safety_lens.core import LensHooks, SafetyLens
 
 

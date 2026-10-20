@@ -1,0 +1,2 @@
+include app.py requirements.txt DEPLOYMENT.md REVIEW.md Dockerfile .dockerignore
+recursive-include tests *.py
