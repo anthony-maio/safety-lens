@@ -1,7 +1,7 @@
 # Tested direct dependencies for the demo. The library ranges live in pyproject.toml.
 torch==2.14.1
 transformers==5.20.2
-gradio==6.30.0
+gradio==6.32.0
 plotly==6.5.2
 spaces==0.51.3
 setuptools==84.2.0
